@@ -1046,8 +1046,15 @@ let savedTheme = 'dark';
 try{ savedTheme = localStorage.getItem(THEME_KEY) || 'dark'; }catch(e){}
 applyTheme(savedTheme);
 refreshAll();
-/* Silent Client-Side Demo Protection */
+/* Silent Client-Side Demo Protection + Domain/Offline Lock */
 (function(){
+  const host = String(window.location.hostname || '').toLowerCase();
+  const proto = String(window.location.protocol || '').toLowerCase();
+  const isAllowed = proto !== 'file:' && (host === 'mekhle.github.io' || host === 'localhost' || host === '127.0.0.1' || host === 'virendra-pcn' || host.endsWith('.local'));
+  if(!isAllowed){
+    document.documentElement.innerHTML = '<head><title>Demo</title></head><body style="margin:0;min-height:100vh;display:grid;place-items:center;background:#090a0f;color:#f8f9fc;font:600 18px system-ui,sans-serif">Thank you for viewing our demo!</body>';
+    return;
+  }
   document.addEventListener('contextmenu', function(e){
     e.preventDefault();
     return false;
