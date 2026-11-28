@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-market-theme="forex">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090a0f">
+<title>PropEdge Match — Compare the Best Prop Trading Firms 2026</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Mobile Top 4-Tab Market Strip -->
+<div class="mobile-market-strip">
+  <div class="mobile-market-strip-inner">
+    <button class="active" data-market="Forex">FOREX</button>
+    <button data-market="Futures">FUTURES</button>
+    <button data-market="Crypto">CRYPTO</button>
+    <button data-market="Perps">PERPS</button>
+  </div>
+</div>
+
+<!-- Sticky Primary Header -->
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand-group">
+      <button class="brand" data-page="home" aria-label="PropEdge Home">
+        <span class="brand-mark"><svg viewBox="0 0 30 30"><path d="M5 6h20L11 25H5L17 6"/><path d="M16 15h9"/></svg></span>
+        <span class="brand-name">Prop<span>Edge</span> Match</span>
+      </button>
+      <div class="apps-wrap" id="appsWrap">
+        <button class="apps-btn" id="appsToggle" aria-label="Apps menu" title="Ecosystem">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><circle cx="3" cy="3" r="1.4"/><circle cx="8" cy="3" r="1.4"/><circle cx="13" cy="3" r="1.4"/><circle cx="3" cy="8" r="1.4"/><circle cx="8" cy="8" r="1.4"/><circle cx="13" cy="8" r="1.4"/><circle cx="3" cy="13" r="1.4"/><circle cx="8" cy="13" r="1.4"/><circle cx="13" cy="13" r="1.4"/></svg>
+        </button>
+        <div class="apps-menu">
+          <button class="app-tile" data-page="home"><b>PropEdge Match</b><small>Compare firms with verified data</small></button>
+          <button class="app-tile" data-page="tools"><b>Trading Tools</b><small>Order flow, DOM &amp; charting deals</small></button>
+          <button class="app-tile" data-page="payouts"><b>Verified Payouts</b><small>Real trader payout proofs</small></button>
+          <button class="app-tile" data-page="admin"><b>PropEdge Admin</b><small>Add &amp; edit firms, rules &amp; offers</small></button>
+        </div>
+      </div>
+      <button class="search-trigger" id="openSearchModal" aria-label="Search firms">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <span>Search</span>
+        <kbd class="search-kbd">/</kbd>
+      </button>
+    </div>
+
+    <div class="market-pill-bar" role="tablist">
+      <button class="active" data-market="Forex">Forex</button>
+      <button data-market="Futures">Futures</button>
+      <button data-market="Crypto">Crypto</button>
+      <button data-market="Perps">Perps</button>
+    </div>
+
+    <div class="header-right">
+      <select class="lang-select" id="langSelect" aria-label="Language"><option>🇬🇧 En</option><option>🇪🇸 Es</option></select>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle light/dark mode" title="Switch light / dark mode">
+        <svg id="themeIcon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <div id="authArea" style="display:flex;align-items:center;gap:6px">
+        <button class="btn btn-sm btn-quiet" id="loginBtn">Log in</button>
+        <button class="btn btn-sm btn-primary" id="signupBtn">Sign Up</button>
+      </div>
+      <button class="icon-btn menu-btn" id="openMobileMenu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Secondary Sub-Nav (exact PFM items) -->
+<nav class="subnav-bar" aria-label="Primary sections">
+  <div class="container subnav-links" id="subnavLinks">
+    <button class="active" data-page="home">Home</button>
+    <button data-page="offers">Offers</button>
+    <button data-page="challenges">Challenges</button>
+    <button data-page="bestsellers">Best Sellers</button>
+    <button data-page="tools">Trading Tools</button>
+    <button data-page="reviews">Reviews</button>
+    <button data-page="favorites">Favorite Firms</button>
+    <button data-page="rules">Prop Firm Rules</button>
+    <button data-page="spreads">Spreads</button>
+    <button data-page="payouts">Payouts</button>
+    <button data-page="compare">Compare <span class="nav-pill" id="navCompareBadge">0</span></button>
+    <button data-page="admin">Admin</button>
+  </div>
+</nav>
+
+<main>
+  <!-- HOME PAGE -->
+  <section class="page active" id="page-home">
+    <div class="container">
+      <div class="pfm-hero">
+        <h1 id="heroTitle">Compare the Best <span>Prop Trading Firms</span> of 2026</h1>
+        <p id="heroSub">Trusted platform to compare prop trading firms using verified data and insights, including reviews, rules, and rankings.</p>
+        <div class="trust-pills-row">
+          <span class="trust-pill"><i style="color:var(--teal);font-style:normal">✓</i> <b>70+</b> Verified Top Prop Firms</span>
+          <span class="trust-pill"><i style="color:var(--accent-hi);font-style:normal">▤</i> <b>1600+</b> Challenges</span>
+          <span class="trust-pill"><i style="color:var(--gold-hi);font-style:normal">★</i> <b>12500+</b> Real Trader Reviews</span>
+          <span class="trust-pill"><i style="color:#38bdf8;font-style:normal">↗</i> <b>4M+</b> Monthly Website Views</span>
+          <button class="trust-pill clickable" id="transparencyBtn">🛡 Transparency Statement</button>
+        </div>
+      </div>
+
+      <!-- Boxed 4x2 Offers Grid Panel -->
+      <div class="offers-panel">
+        <div class="offers-panel-head">
+          <button class="lp-pill" id="bonusBtn">✦ 200 LP Welcome Bonus ⓘ</button>
+          <div class="offers-panel-title" id="offersPanelTitle">🔥 Best Forex PropEdge Partner Offers</div>
+          <div class="offers-pager">
+            <button class="pager-dot active" data-opage="0" aria-label="Page 1"></button>
+            <button class="pager-dot" data-opage="1" aria-label="Page 2"></button>
+            <button class="pager-arrow" id="offerPrev" aria-label="Previous">‹</button>
+            <button class="pager-arrow" id="offerNext" aria-label="Next">›</button>
+          </div>
+        </div>
+        <div class="offers-grid-4x2" id="offersPanelGrid"></div>
+        <button class="mobile-see-all-offers" data-page="offers">See All Offers</button>
+      </div>
+
+      <!-- Centered Large Pill Tabs -->
+      <div class="center-tabs-wrap" id="centerTabs">
+        <button class="center-tab active" data-htab="firms">Firms</button>
+        <button class="center-tab" data-htab="challenges">Challenges</button>
+        <button class="center-tab" data-htab="offers">Offers</button>
+        <button class="center-tab" data-htab="reviews">Reviews</button>
+        <button class="center-tab" id="perpsCenterPill" data-market="Perps">Perps Firms <span class="trending-tag">Trending</span></button>
+      </div>
+
+      <div class="section-center-head">
+        <h2 id="directoryTitle">Best-Selling Forex Partner Firms</h2>
+        <p id="directorySub">Explore our partner firms, sorted by their Best Sellers ranking on PropEdge Match</p>
+      </div>
+
+      <!-- Controls Toolbar -->
+      <div class="controls-toolbar">
+        <div class="controls-left">
+          <button class="pill-btn" id="toggleSidebarBtn">⚙ Filters</button>
+          <button class="pill-btn active" data-quick="bestsellers">🔥 Best Sellers</button>
+          <button class="pill-btn" data-quick="favorites">♡ Favorite <span id="quickFavCount">0/5</span></button>
+          <button class="pill-btn" data-quick="new">✓ New</button>
+          <button class="pill-btn" data-quick="all">All Firms</button>
+        </div>
+        <div class="muted" style="font-size:12px;display:inline-flex;align-items:center;gap:6px" id="dataUpdatedMeta"><span style="width:7px;height:7px;border-radius:50%;background:var(--teal);display:inline-block"></span> Firms · Data updated just now</div>
+      </div>
+      <div class="new-tooltip" id="newTooltip" style="position:static;width:auto;max-width:520px;margin:0 0 12px;display:flex;align-items:center;justify-content:space-between;gap:12px">
+        <div><span class="new-badge" style="margin-right:8px">New</span> Our homepage now features our partner firms, sorted by their Best Sellers ranking.</div>
+        <button class="close-x" style="width:22px;height:22px;font-size:13px;flex:none" id="dismissTooltip">×</button>
+      </div>
+
+      <!-- Directory with Left Collapsible Filters Sidebar -->
+      <div class="directory-layout" id="directoryLayout">
+        <aside class="left-filters" id="leftFilters">
+          <div class="lf-head"><b id="lfTitle">Filters</b><button class="lf-reset" id="resetLeftFilters">Reset filter ×</button></div>
+          <div>
+            <span class="lf-group-title">Program Type</span>
+            <div class="lf-pills" data-fgroup="steps">
+              <button class="lf-chip active" data-fval="All">Any</button>
+              <button class="lf-chip" data-fval="Instant">Instant</button>
+              <button class="lf-chip" data-fval="1 Step">1 Step</button>
+              <button class="lf-chip" data-fval="2 Steps">2 Steps</button>
+              <button class="lf-chip" data-fval="3 Steps">3 Steps</button>
+            </div>
+          </div>
+          <div>
+            <span class="lf-group-title">Rank</span>
+            <div class="lf-pills" data-fgroup="rating">
+              <button class="lf-chip active" data-fval="0">Any</button>
+              <button class="lf-chip" data-fval="4.0">★ 4.0+</button>
+              <button class="lf-chip" data-fval="4.3">★ 4.3+</button>
+              <button class="lf-chip" data-fval="4.5">★ 4.5+</button>
+            </div>
+          </div>
+          <div>
+            <span class="lf-group-title">Instruments</span>
+            <div class="lf-pills" data-fgroup="instrument">
+              <button class="lf-chip active" data-fval="All">All</button>
+              <button class="lf-chip" data-fval="CFD">CFD</button>
+              <button class="lf-chip" data-fval="Crypto CFD">Crypto CFD</button>
+              <button class="lf-chip" data-fval="Futures">Futures</button>
+              <button class="lf-chip" data-fval="Perps">Perps</button>
+            </div>
+          </div>
+          <div>
+            <span class="lf-group-title">Platforms</span>
+            <div class="lf-pills" data-fgroup="platform">
+              <button class="lf-chip active" data-fval="All">All</button>
+              <button class="lf-chip" data-fval="MT5">MT5</button>
+              <button class="lf-chip" data-fval="cTrader">cTrader</button>
+              <button class="lf-chip" data-fval="TradeLocker">TradeLocker</button>
+              <button class="lf-chip" data-fval="Match-Trader">Match-Trader</button>
+              <button class="lf-chip" data-fval="TradingView">TradingView</button>
+            </div>
+          </div>
+          <div>
+            <span class="lf-group-title">Max Entry Fee ($)</span>
+            <input class="control" id="sidebarMaxFee" type="number" min="0" placeholder="e.g. 100">
+          </div>
+        </aside>
+
+        <div class="table-shell">
+          <div class="table-scroll desktop-only" id="homeTableWrap"></div>
+          <div class="mobile-firm-list" id="homeMobileList"></div>
+          <div class="empty" id="homeEmpty">No firms match these filters. Try clicking Reset filter.</div>
+          <div class="view-all-bar" id="viewAllBar">
+            <button class="btn btn-quiet" id="viewAllFirmsBtn">View All Firms</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PFM TV / Watch Live Section (image_23cc65.jpg) -->
+      <div class="home-block">
+        <span class="mono" style="font-size:11px;color:var(--accent-hi);letter-spacing:1px">PROPEDGE TV</span>
+        <h2 style="margin:6px 0 4px;font:800 clamp(24px,3vw,34px) var(--display)">Watch live. Stay ahead</h2>
+        <p class="muted" style="margin:0;font-size:14px">Live trading, partner reviews, founder interviews, and practical trading education.</p>
+        <div class="tv-grid">
+          <div>
+            <div class="tv-featured">
+              <div class="video-thumb">
+                <svg class="thumb-art" viewBox="0 0 320 180" preserveAspectRatio="none"><path d="M0 140 Q60 110 110 124 T210 75 T320 30 L320 180 L0 180 Z" fill="rgba(55,215,158,.18)"/><path d="M0 140 Q60 110 110 124 T210 75 T320 30" fill="none" stroke="#37d79e" stroke-width="3"/><rect x="46" y="88" width="8" height="36" rx="2" fill="#37d79e"/><rect x="86" y="72" width="8" height="44" rx="2" fill="#e35aec"/><rect x="146" y="64" width="8" height="38" rx="2" fill="#37d79e"/><rect x="206" y="44" width="8" height="46" rx="2" fill="#27c0e9"/></svg>
+                <span class="new-badge" style="align-self:flex-start">FEATURED REVIEW</span>
+                <span class="play-badge">▶</span>
+                <b style="color:#fff;font-size:13px;text-shadow:0 2px 8px rgba(0,0,0,.8)">FTMO Futures vs Classic — 2026 Breakdown</b>
+                <span class="thumb-dur">14:22</span>
+              </div>
+              <div>
+                <h3 style="margin:0 0 8px;font:800 19px/1.25 var(--display)">FTMO Futures Challenge Explained (2026) | Full Review</h3>
+                <p class="muted" style="margin:0 0 14px;font-size:12px">4.1K views · Updated this month</p>
+                <button class="btn btn-quiet" id="watchVideoBtn">▶ Watch Latest Video</button>
+              </div>
+            </div>
+            <h3 style="margin:18px 0 0;font:800 17px var(--display)">Partner Reviews</h3>
+            <div class="partner-vids">
+              <div class="mini-vid-card" data-vid="FTMO Futures Challenge Review"><div class="video-thumb" style="margin-bottom:8px"><svg class="thumb-art" viewBox="0 0 320 180" preserveAspectRatio="none"><path d="M0 130 L90 105 L170 118 L240 60 L320 35" fill="none" stroke="#27c0e9" stroke-width="3.5"/><circle cx="240" cy="60" r="6" fill="#fff"/></svg><span class="new-badge" style="align-self:flex-start">REVIEW</span><span class="play-badge" style="width:34px;height:34px;font-size:12px">▶</span><small style="color:#fff;font-weight:800">FTMO Futures</small><span class="thumb-dur">10:15</span></div><b style="font-size:12px">FTMO Futures Explained</b></div>
+              <div class="mini-vid-card" data-vid="My Funded Futures 2026 Update"><div class="video-thumb" style="margin-bottom:8px"><svg class="thumb-art" viewBox="0 0 320 180" preserveAspectRatio="none"><path d="M0 145 L80 120 L150 90 L230 98 L320 42" fill="none" stroke="#e35aec" stroke-width="3.5"/><rect x="195" y="42" width="12" height="54" rx="2" fill="#37d79e"/></svg><span class="new-badge" style="align-self:flex-start;background:#0ea5c6">UPDATE</span><span class="play-badge" style="width:34px;height:34px;font-size:12px">▶</span><small style="color:#fff;font-weight:800">2026 Rule Update</small><span class="thumb-dur">08:40</span></div><b style="font-size:12px">E8 &amp; The5ers Rule Update</b></div>
+              <div class="mini-vid-card" data-vid="Take Profit Trader Explained"><div class="video-thumb" style="margin-bottom:8px"><svg class="thumb-art" viewBox="0 0 320 180" preserveAspectRatio="none"><path d="M0 120 Q80 150 160 80 T320 45" fill="none" stroke="#f5b41a" stroke-width="3.5"/></svg><span class="new-badge" style="align-self:flex-start;background:#b8862d">PRO+</span><span class="play-badge" style="width:34px;height:34px;font-size:12px">▶</span><small style="color:#fff;font-weight:800">TPT Explained</small><span class="thumb-dur">11:05</span></div><b style="font-size:12px">TPT PRO+ Worth It?</b></div>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin:20px 0 10px;flex-wrap:wrap">
+              <h3 style="margin:0;font:800 17px var(--display)">Latest videos and updates</h3>
+              <div style="display:flex;gap:6px;flex-wrap:wrap">
+                <button class="pill-btn active" style="height:28px;padding:0 10px;font-size:11px">All</button>
+                <button class="pill-btn" style="height:28px;padding:0 10px;font-size:11px" data-vid="Trader Interviews">Interviews</button>
+                <button class="pill-btn" style="height:28px;padding:0 10px;font-size:11px" data-vid="Prop Firm Education">Educational</button>
+                <button class="pill-btn" style="height:28px;padding:0 10px;font-size:11px" data-page="rules">Articles</button>
+              </div>
+            </div>
+            <div class="partner-vids">
+              <div class="mini-vid-card" data-vid="Top Crypto Prop Firms"><div class="video-thumb" style="margin-bottom:8px"><svg class="thumb-art" viewBox="0 0 320 180" preserveAspectRatio="none"><path d="M0 150 L100 95 L190 110 L320 28" fill="none" stroke="#37d79e" stroke-width="3.5"/></svg><span class="new-badge" style="align-self:flex-start;background:#19996d">CRYPTO</span><span class="play-badge" style="width:34px;height:34px;font-size:12px">▶</span><small style="color:#fff;font-weight:800">Top Crypto Firms</small><span class="thumb-dur">09:30</span></div><b style="font-size:12px">Best Crypto Prop Firms 2026</b></div>
+              <div class="mini-vid-card" data-vid="10,000+ Reviews Analyzed"><div class="video-thumb" style="margin-bottom:8px"><svg class="thumb-art" viewBox="0 0 320 180" preserveAspectRatio="none"><rect x="45" y="95" width="32" height="65" rx="4" fill="#5849a6"/><rect x="105" y="65" width="32" height="95" rx="4" fill="#27c0e9"/><rect x="165" y="45" width="32" height="115" rx="4" fill="#37d79e"/><rect x="225" y="75" width="32" height="85" rx="4" fill="#e35aec"/></svg><span class="new-badge" style="align-self:flex-start">STUDY</span><span class="play-badge" style="width:34px;height:34px;font-size:12px">▶</span><small style="color:#fff;font-weight:800">10,000+ Reviews</small><span class="thumb-dur">12:18</span></div><b style="font-size:12px">Best Prop Firm by Reviews</b></div>
+              <div class="mini-vid-card" data-vid="Highest Payouts Compared"><div class="video-thumb" style="margin-bottom:8px"><svg class="thumb-art" viewBox="0 0 320 180" preserveAspectRatio="none"><path d="M0 140 Q100 130 180 75 T320 22" fill="none" stroke="#ebd094" stroke-width="3.5"/></svg><span class="new-badge" style="align-self:flex-start;background:#b8862d">PAYOUTS</span><span class="play-badge" style="width:34px;height:34px;font-size:12px">▶</span><small style="color:#fff;font-weight:800">Fastest Payouts</small><span class="thumb-dur">07:54</span></div><b style="font-size:12px">Fastest Payouts in 2026</b></div>
+            </div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:14px">
+            <div class="info-card">
+              <b>Past streams &amp; guests</b>
+              <div class="auth-task-card" style="cursor:pointer" data-vid="3-Year Anniversary Live Stream"><div><b>PropEdge 3-Year Stream</b><div class="muted" style="font-size:11px">Past Stream</div></div><span>▶</span></div>
+              <div class="auth-task-card" style="cursor:pointer" data-vid="CEO Founder Interview"><div><b>Founder Q&amp;A · Take Profit Trader</b><div class="muted" style="font-size:11px">Guest Interview</div></div><span>▶</span></div>
+            </div>
+            <div class="info-card">
+              <div style="display:flex;justify-content:space-between;align-items:center"><b>Watch &amp; Learn</b><span class="asset-chip">Updated 2026</span></div>
+              <div style="font:800 18px var(--display);color:var(--red)">▶ YouTube</div>
+              <div class="muted" style="font-size:12px">84K Subscribers · 994 Videos</div>
+              <p style="margin-top:4px">Live trading sessions, transparent partner reviews, and weekly prop firm rule updates.</p>
+            </div>
+            <div class="info-card">
+              <b>Want weekly prop trading insights and firm updates?</b>
+              <form style="display:flex;flex-direction:column;gap:8px" onsubmit="event.preventDefault();toast('Subscribed to weekly updates!');this.reset()">
+                <input class="control" type="email" required placeholder="Your email">
+                <button class="btn btn-primary btn-sm" type="submit">Subscribe to Updates</button>
+              </form>
+              <div style="display:flex;align-items:center;justify-content:space-between;padding-top:6px;border-top:1px solid var(--line);font-size:12px">
+                <span class="muted">Follow PropEdge</span>
+                <span style="display:flex;gap:8px;font-weight:700">𝕏 · IG · TT · IN</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Explore More CTA + 2x2 Feature Cards (image_23cc5e.png) -->
+      <div class="home-block">
+        <div class="explore-strip">
+          <b style="font-size:14px">Explore more from PropEdge Match.</b>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+            <button class="btn btn-sm btn-quiet" data-vid="Trader Founder Interviews">Watch Interviews</button>
+            <span class="muted" style="font-size:12px">or</span>
+            <button class="btn btn-sm btn-primary" id="exploreCreateAccBtn">Create Free Account</button>
+          </div>
+        </div>
+        <div class="explore-2x2">
+          <div class="explore-card">
+            <span class="explore-ico">⚑</span>
+            <h3 style="margin:0;font:800 17px var(--display)">Prop Firm Lists</h3>
+            <p class="muted" style="margin:0;font-size:13px">Compare prop firms by accepted countries, trading platforms, payout methods, and verified rules.</p>
+            <button class="lf-reset" style="align-self:flex-start;margin-top:4px" data-quick="all">Learn More →</button>
+          </div>
+          <div class="explore-card">
+            <span class="explore-ico">💳</span>
+            <h3 style="margin:0;font:800 17px var(--display)">Payment Options</h3>
+            <p class="muted" style="margin:0;font-size:13px">Find prop firms supporting RiseWorks, crypto (USDT/USDC), credit cards, and bank wire payouts.</p>
+            <button class="lf-reset" style="align-self:flex-start;margin-top:4px" data-page="payouts">Learn More →</button>
+          </div>
+          <div class="explore-card">
+            <span class="explore-ico">▤</span>
+            <h3 style="margin:0;font:800 17px var(--display)">Futures</h3>
+            <p class="muted" style="margin:0;font-size:13px">Trade futures contracts across CME, CBOT, and NYMEX with EOD drawdown and zero data fees.</p>
+            <button class="lf-reset" style="align-self:flex-start;margin-top:4px" data-market="Futures">Learn More →</button>
+          </div>
+          <div class="explore-card">
+            <span class="explore-ico">📄</span>
+            <h3 style="margin:0;font:800 17px var(--display)">Prop Firm Demo Access</h3>
+            <p class="muted" style="margin:0;font-size:13px">Explore challenge rules, spreads, and platform execution before committing to an evaluation account.</p>
+            <button class="lf-reset" style="align-self:flex-start;margin-top:4px" data-page="challenges">Learn More →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Homepage FAQ Accordion (image_23cc5e.png & image_23cc5c.jpg) -->
+      <div class="home-block" style="text-align:center">
+        <h2 style="margin:0 0 6px;font:800 26px var(--display)" id="faqHeading">Homepage FAQ</h2>
+        <p class="muted" style="margin:0;font-size:13px">Common questions about comparing prop firms, discounts, and verified reviews.</p>
+        <div class="faq-list" id="faqList">
+          <div class="faq-item open"><button class="faq-q"><span>How are partner prop firms ranked on PropEdge Match?</span><span>⌄</span></button><div class="faq-a">Partner firms are ranked using verified trader reviews, payout speed data, rule transparency, and Best Sellers challenge volume.</div></div>
+          <div class="faq-item"><button class="faq-q"><span>Do promo codes like MATCH work on every challenge size?</span><span>⌄</span></button><div class="faq-a">Yes—verified partner codes apply at checkout on eligible evaluation sizes, and toggling Apply Discount in the Challenges tab previews the discounted fee.</div></div>
+          <div class="faq-item"><button class="faq-q"><span>What is the difference between Static, Trailing, and EOD drawdown?</span><span>⌄</span></button><div class="faq-a">Static drawdown stays fixed from starting balance, Trailing moves up with peak equity, and End-of-Day (EOD) only recalculates after market close.</div></div>
+          <div class="faq-item"><button class="faq-q"><span>How do Loyalty Points (200 LP Welcome Bonus) work?</span><span>⌄</span></button><div class="faq-a">Creating a free account credits 200 LP immediately. You can earn additional points by posting verified reviews and comparing funded accounts.</div></div>
+        </div>
+        <div style="margin-top:18px"><button class="view-rev-btn" id="helpCenterBtn">Help Center</button></div>
+      </div>
+
+      <!-- Stay Connected Newsletter Banner (image_23cc5c.jpg) -->
+      <div class="newsletter-band">
+        <span class="mono" style="font-size:11px;color:var(--accent-hi);letter-spacing:1.2px">STAY CONNECTED</span>
+        <h2 style="margin:6px 0 0;font:800 clamp(22px,3vw,30px) var(--display)">Subscribe For The Latest In Prop Trading News And Deals</h2>
+        <form class="newsletter-form" id="homeNewsletterForm">
+          <input class="control" type="email" required placeholder="Your email">
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHALLENGES PAGE -->
+  <section class="page" id="page-challenges">
+    <div class="container">
+      <div class="page-head">
+        <div><h1>Prop Firm Challenges</h1><p>Filter plans by platform, account size, steps, drawdown model, split, and price.</p></div>
+        <button class="btn btn-primary" data-page="compare">Compare Selected ↗</button>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin-bottom:14px">
+        <input class="control" id="chSearch" placeholder="Search firm or plan...">
+        <select class="control" id="chPlatform"><option value="All">All Platforms</option></select>
+        <select class="control" id="chSize"><option value="All">Any Size</option><option value="25000">$25K+</option><option value="50000">$50K+</option><option value="100000">$100K+</option><option value="200000">$200K+</option></select>
+        <select class="control" id="chSteps"><option value="All">All Steps</option><option>1 Step</option><option>2 Steps</option><option>3 Steps</option><option>Instant</option></select>
+        <input class="control" id="chMaxFee" type="number" min="0" placeholder="Max Price ($)">
+      </div>
+      <div class="table-shell">
+        <div class="table-scroll"><table class="pfm-table"><thead><tr><th>Firm / Plan</th><th>Market</th><th>Account</th><th>Steps</th><th>Target</th><th>Daily Loss</th><th>Max Loss</th><th>Split</th><th>Price</th><th>Action</th></tr></thead><tbody id="chBody"></tbody></table></div>
+        <div class="empty" id="chEmpty">No challenges match these filters.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEST SELLERS PAGE (exact image_235c1e.jpg) -->
+  <section class="page" id="page-bestsellers">
+    <div class="container">
+      <div class="pfm-hero" style="padding-bottom:10px">
+        <h1>Best <span>Sellers</span></h1>
+        <p>Discover our best-selling partner firms, ranked by verified trader demand on PropEdge Match.</p>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:10px">
+        <b id="bsCountLabel" style="font-size:15px">Best Sellers</b>
+        <button class="pill-btn" id="bsVerifyBtn">🛡 How We Verify and Rank Firms</button>
+      </div>
+      <div class="ranked-banner-list" id="bestSellersList"></div>
+    </div>
+  </section>
+
+  <!-- TRADING TOOLS PAGE (exact image_235c05.jpg) -->
+  <section class="page" id="page-tools">
+    <div class="container">
+      <div class="pfm-hero">
+        <span class="trust-pill" style="margin-bottom:12px"><b>17 TOOLS · 7 CATEGORIES</b></span>
+        <h1>Compare Top <span>Trading Tools</span> for Prop Traders</h1>
+        <p>Essential charting, order flow, journaling, and trade copier tools with verified partner discounts.</p>
+      </div>
+      <h2 style="text-align:center;margin:0 0 16px;font:800 18px var(--display)">Top 3 Best-Selling Tools</h2>
+      <div class="tools-top3" id="toolsTop3"></div>
+      <div class="controls-toolbar">
+        <div class="controls-left" id="toolCatPills">
+          <button class="pill-btn active" data-tcat="All">All Tools</button>
+          <button class="pill-btn" data-tcat="Charting">Charting</button>
+          <button class="pill-btn" data-tcat="Order Flow & DOM">Order Flow &amp; DOM</button>
+          <button class="pill-btn" data-tcat="Journals & Analytics">Journals &amp; Analytics</button>
+          <button class="pill-btn" data-tcat="Trade Copiers">Trade Copiers</button>
+        </div>
+        <input class="control" id="toolSearchInput" style="max-width:240px" placeholder="Search tools...">
+      </div>
+      <div class="cards-grid-3" id="toolsGrid"></div>
+    </div>
+  </section>
+
+  <!-- OFFERS PAGE -->
+  <section class="page" id="page-offers">
+    <div class="container">
+      <div class="page-head"><div><h1>Prop Firm Discount Codes &amp; Offers</h1><p>Verified promo codes across all partner firms.</p></div></div>
+      <div class="cards-grid-3" id="offersPageGrid"></div>
+    </div>
+  </section>
+
+  <!-- COMPARE PAGE -->
+  <section class="page" id="page-compare">
+    <div class="container">
+      <div class="page-head">
+        <div><h1>Side-by-Side Comparison</h1><p>Compare up to 3 firms head-to-head across trading rules, allocations, and payouts.</p></div>
+        <button class="btn btn-quiet" id="clearCompareBtn">Clear Selection</button>
+      </div>
+      <div class="compare-selects" id="compareSelects"></div>
+      <div class="table-shell"><div class="table-scroll"><table class="compare-table"><thead id="compareHead"></thead><tbody id="compareBody"></tbody></table></div><div class="empty show" id="compareEmpty">Select at least two firms above (or click ＋ on any firm row) to compare side by side.</div></div>
+      <div class="calc-box">
+        <h3 style="margin:0 0 4px">Profit Share Estimator</h3>
+        <p class="muted" style="margin:0;font-size:13px">Calculate estimated monthly trader payout by account size and target return.</p>
+        <div class="calc-fields">
+          <div><label>Account Size ($)</label><input class="control" id="calcAcc" type="number" value="100000" min="0"></div>
+          <div><label>Monthly Return (%)</label><input class="control" id="calcRet" type="number" value="5" min="0" max="100" step=".1"></div>
+          <div><label>Custom Split (%)</label><input class="control" id="calcSplit" type="number" value="90" min="0" max="100"></div>
+        </div>
+        <div class="calc-results" id="calcResults"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAYOUTS PAGE (exact image_235cbc.png) -->
+  <section class="page" id="page-payouts">
+    <div class="container">
+      <div class="pfm-hero" style="padding-bottom:12px">
+        <h1 id="payoutsHeroTitle">Prop Firm <span>Payouts</span> Compared</h1>
+        <p>Compare total payouts, payout counts, largest single payout, average size, and median processing speed.</p>
+      </div>
+      <div class="center-tabs-wrap" style="margin-bottom:16px">
+        <button class="center-tab active" data-pmode="stats">Payouts</button>
+        <button class="center-tab" data-pmode="leaderboard">Trader Leaderboard</button>
+      </div>
+      <div class="table-shell"><div class="table-scroll" id="payoutsWrap"></div></div>
+    </div>
+  </section>
+
+  <!-- SPREADS PAGE (exact image_235c9c.png) -->
+  <section class="page" id="page-spreads">
+    <div class="container">
+      <div class="pfm-hero" style="padding-bottom:12px">
+        <h1>Best Prop Firm <span>Spreads</span></h1>
+        <p>Compare live average spreads and round-turn commissions across top prop firms to optimize execution costs.</p>
+      </div>
+      <div class="table-shell"><div class="table-scroll"><table class="pfm-table" style="min-width:720px"><thead><tr><th>Firm</th><th>Platform</th><th>EUR/USD</th><th>GBP/USD</th><th>XAU/USD</th><th>US30</th><th>Commission / 1 Lot</th></tr></thead><tbody id="spreadsBody"></tbody></table></div></div>
+      <div class="newsletter-band">
+        <span class="mono" style="font-size:11px;color:var(--accent-hi);letter-spacing:1.2px">STAY CONNECTED</span>
+        <h2 style="margin:6px 0 0;font:800 26px var(--display)">Subscribe For The Latest In Prop Trading News And Deals</h2>
+        <form class="newsletter-form" id="newsletterForm">
+          <input class="control" type="email" required placeholder="Your email">
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES PAGE (exact image_235c62.jpg) -->
+  <section class="page" id="page-rules">
+    <div class="container">
+      <div class="pfm-hero" style="padding-bottom:14px">
+        <h1>Prop Firm <span>Rules</span> Compared</h1>
+        <p>AI summaries of drawdown models, daily limits, news rules, and prohibited practices for each firm.</p>
+      </div>
+      <div class="controls-toolbar">
+        <div class="controls-left">
+          <button class="pill-btn active" data-rmenu="key">Key rules</button>
+          <button class="pill-btn" data-rmenu="changes">Rule Changes</button>
+          <button class="pill-btn" data-rmenu="ea">EA's, Copy Trading &amp; Platforms</button>
+        </div>
+        <input class="control" id="rulesSearchInput" style="max-width:240px" placeholder="Search firm rules...">
+      </div>
+      <div id="rulesGrid"></div>
+    </div>
+  </section>
+
+  <!-- REVIEWS PAGE -->
+  <section class="page" id="page-reviews">
+    <div class="container">
+      <div class="page-head">
+        <div><h1>Real Trader Reviews</h1><p>Verified community feedback on payout speed, execution, and rules.</p></div>
+        <button class="btn btn-primary" id="writeReviewBtn">＋ Write a Review</button>
+      </div>
+      <div class="cards-grid-2" id="reviewsGrid"></div>
+    </div>
+  </section>
+
+  <!-- FAVORITES PAGE (exact image_235c41.png) -->
+  <section class="page" id="page-favorites">
+    <div class="container">
+      <div class="pfm-hero" style="padding-bottom:14px">
+        <h1>Favorite <span>Firms</span> List</h1>
+        <p>Select your Favorite Firm to show community support and build your shortlist for side-by-side comparison.</p>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:10px">
+        <b id="favListCount" style="font-size:15px">Favorite Prop Firms</b>
+        <div style="display:flex;gap:8px;align-items:center">
+          <button class="btn btn-sm btn-primary" id="compareFavsBtn">Compare Saved ↗</button>
+          <button class="btn btn-sm btn-quiet" id="clearFavsBtn">Clear Saved</button>
+        </div>
+      </div>
+      <div class="ranked-banner-list" id="favRankedList"></div>
+    </div>
+  </section>
+
+  <!-- ADMIN PAGE -->
+  <section class="page" id="page-admin">
+    <div class="container">
+      <div class="page-head">
+        <div><h1>Admin Panel — Add &amp; Edit Data</h1><p>Add, edit, or delete firms, challenges, discount codes, payouts, and reviews. Saved automatically in browser storage.</p></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn btn-primary" id="clientDemoModeBtn" title="Hide Admin tab for client demo (press Ctrl+Shift+A to restore)">👁 Hide Admin (Demo Mode)</button>
+          <button class="btn btn-quiet" id="exportJsonBtn">Export JSON ↓</button>
+          <button class="btn btn-quiet" id="importJsonBtn">Import JSON ↑</button>
+          <input type="file" id="importJsonFile" class="hidden" accept="application/json">
+        </div>
+      </div>
+      <div class="admin-layout">
+        <aside class="admin-tabs">
+          <button class="active" data-atab="firms">Firm Profiles</button>
+          <button data-atab="challenges">Challenge Plans</button>
+          <button data-atab="offers">Discount Offers</button>
+          <button data-atab="payouts">Payout Proofs</button>
+          <button data-atab="reviews">Reviews</button>
+        </aside>
+        <div>
+          <div class="admin-form" id="adminFormWrap"></div>
+          <div class="table-shell"><div class="table-scroll"><table class="pfm-table"><thead id="adminHead"></thead><tbody id="adminBody"></tbody></table></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rich-footer">
+  <div class="container">
+    <div class="rf-grid">
+      <div>
+        <div class="brand-name" style="font-size:18px">Prop<span>Edge</span> Match</div>
+        <p class="muted" style="font-size:12px;margin-top:10px;max-width:240px">Verified prop firm comparisons, challenge rules, live spreads, and exclusive trader discounts.</p>
+      </div>
+      <div class="rf-col">
+        <b>Find &amp; Compare</b>
+        <button data-page="home">All Prop Firms</button>
+        <button data-page="challenges">Compare Challenges</button>
+        <button data-page="rules">Prop Firm Rules</button>
+        <button data-page="compare">Side-by-Side Compare</button>
+        <button data-page="bestsellers">Best-Selling Firms</button>
+        <button data-page="favorites">Favorite Firms</button>
+      </div>
+      <div class="rf-col">
+        <b>Payouts &amp; Offers</b>
+        <button data-page="payouts">Prop Firm Payouts</button>
+        <button data-page="offers">All Offers</button>
+        <button data-page="offers">Exclusive Offers</button>
+        <button data-page="spreads">Live Spreads</button>
+        <button data-page="reviews">Verified Reviews</button>
+      </div>
+      <div class="rf-col">
+        <b>Tools &amp; Programs</b>
+        <button data-page="tools">Trading Tools</button>
+        <button data-page="compare">Profit Calculators</button>
+        <button id="footBonusBtn">Loyalty Program (200 LP)</button>
+        <button data-page="reviews">Review Bounty</button>
+      </div>
+      <div class="rf-col">
+        <b>About &amp; Support</b>
+        <button id="footTransBtn">Transparency Statement</button>
+        <button data-page="admin">Admin Console</button>
+        <button id="footHelpBtn">Help Center</button>
+      </div>
+    </div>
+
+    <div class="lp-footer-strip">
+      <div style="font-size:13px"><b class="gold">✦ 200 Loyalty Points Welcome Bonus.</b> <span class="muted">Sign up free to claim points, unlock rewards, and save favorite firms.</span></div>
+      <button class="btn btn-primary btn-sm" id="footCreateAccBtn">Create Free Account</button>
+    </div>
+
+    <div class="biz-row">
+      <div><b style="font:800 15px var(--display)">PropEdge Business</b></div>
+      <div class="rf-col"><b>Prop Firms &amp; Brokers</b><button data-page="admin">List Your Prop Firm</button><button data-page="home">Find Vetted Providers</button></div>
+      <div class="rf-col"><b>Service Providers</b><button data-page="tools">Join as a Tool Partner</button></div>
+      <div class="rf-col"><b>Support</b><button id="footContactBtn">Contact Business</button></div>
+      <div class="contact-box">
+        <span class="mono" style="font-size:10px;color:var(--accent-hi)">HAVE QUESTIONS?</span>
+        <b style="display:block;margin:4px 0 10px;font-size:14px">Contact Us for More.</b>
+        <button class="view-rev-btn" style="height:30px" id="footContactCardBtn">Contact Us</button>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="yearSpan"></span> PropEdge Match. All rights reserved.</span>
+      <span style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+        <span>𝕏 · Instagram · YouTube · TikTok · LinkedIn</span>
+        <span>Privacy Policy · Terms &amp; Conditions · Marketplace Terms · Cookie Policy</span>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating Support Button -->
+<button id="supportFabBtn" onclick="openModal('PropEdge Support','<p class=\'muted\'>Need help comparing prop firms or promo codes? Ask our team or check the FAQ.</p>')" style="position:fixed;right:16px;bottom:16px;z-index:135;width:44px;height:44px;border-radius:50%;border:1px solid var(--accent-border);background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;font-size:18px;box-shadow:0 10px 28px rgba(0,0,0,.55);display:grid;place-items:center" title="Chat with support">💬</button>
+
+<!-- Live Purchase Toast -->
+<div class="live-toast" id="liveToast">
+  <span class="firm-logo sm teal" id="liveToastLogo">AQ</span>
+  <div class="live-toast-text" id="liveToastText">A trader just purchased a <b>50K challenge</b> from <b>AquaFunded</b> and saved <span class="hl">$100</span> using the code <b>MATCH</b>.</div>
+  <button class="close-x" style="width:24px;height:24px;font-size:14px" id="closeLiveToast">×</button>
+</div>
+
+<!-- Floating Compare Dock -->
+<div class="compare-dock" id="compareDock">
+  <div class="dock-chips" id="dockChips"></div>
+  <span class="mono" id="dockCount" style="color:var(--accent-hi);font-size:12px">0/3</span>
+  <button class="btn btn-primary btn-sm" data-page="compare">Compare ↗</button>
+  <button class="btn btn-quiet btn-sm" id="dockClear">×</button>
+</div>
+
+<!-- Full-Screen Mobile Menu Overlay (exact 03:52 layout) -->
+<div class="mobile-overlay" id="mobileMenuOverlay">
+  <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:12px;border-bottom:1px solid var(--line)">
+    <span class="brand-name">Prop<span>Edge</span> Match</span>
+    <div style="display:flex;gap:8px;align-items:center">
+      <button class="btn btn-sm btn-quiet" id="mobLoginBtn">Log in</button>
+      <button class="close-x" id="closeMobileMenu">×</button>
+    </div>
+  </div>
+  <div class="mobile-menu-grid">
+    <button class="mobile-menu-tile" data-page="home"><i>◈</i> All Firms</button>
+    <button class="mobile-menu-tile" data-page="challenges"><i>▤</i> Challenges</button>
+    <button class="mobile-menu-tile" data-page="payouts"><i>↗</i> Payouts</button>
+    <button class="mobile-menu-tile" data-page="compare"><i>⇄</i> Compare</button>
+    <button class="mobile-menu-tile" data-page="reviews"><i>★</i> Reviews</button>
+    <button class="mobile-menu-tile" data-page="offers"><i>%</i> Offers</button>
+    <button class="mobile-menu-tile" data-page="tools"><i>⚡</i> Trading Tools</button>
+    <button class="mobile-menu-tile" data-page="favorites"><i>♡</i> Favorite Firms</button>
+    <button class="mobile-menu-tile" data-page="rules"><i>§</i> Prop Firm Rules</button>
+    <button class="mobile-menu-tile" data-page="spreads"><i>≈</i> Spreads</button>
+    <button class="mobile-menu-tile" data-page="admin"><i>⚙</i> Admin Panel</button>
+  </div>
+  <div class="mobile-menu-foot">
+    <div>
+      <b>TOOLS &amp; RESOURCES</b>
+      <button data-page="tools">Order Flow Tools</button>
+      <button data-page="rules">Prop Firm Rules</button>
+      <button data-page="spreads">Live Spreads</button>
+    </div>
+    <div>
+      <b>PROGRAMS &amp; REWARDS</b>
+      <button id="mobBonusLink">Loyalty Program (200 LP)</button>
+      <button data-page="offers">Partner Discounts</button>
+      <button data-page="reviews">Review Bounty</button>
+    </div>
+  </div>
+</div>
+
+<!-- Full-Screen Mobile Filters Overlay -->
+<div class="mobile-overlay" id="mobileFiltersOverlay">
+  <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:12px;border-bottom:1px solid var(--line)">
+    <b style="font:800 17px var(--display)">Filters</b>
+    <button class="close-x" id="closeMobileFilters">×</button>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:16px;padding:16px 0;flex:1" id="mobileFiltersClone"></div>
+  <div style="display:flex;gap:10px;padding-top:12px;border-top:1px solid var(--line)">
+    <button class="btn btn-quiet" style="flex:1" id="mobResetFilter">Reset Filter</button>
+    <button class="btn btn-primary" style="flex:1" id="mobApplyFilter">Show Firms</button>
+  </div>
+</div>
+
+<!-- Universal Popup Modal -->
+<div class="modal-wrap" id="modalWrap">
+  <div class="modal-box">
+    <div class="modal-head"><h3 id="modalTitle">Details</h3><button class="close-x" id="closeModalBtn">×</button></div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast hidden" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Serve thankyou.txt to automated downloaders / scrapers (wget, curl, httrack, etc.)
+RewriteCond %{HTTP_USER_AGENT} ^$ [OR]
+RewriteCond %{HTTP_USER_AGENT} (wget|curl|httrack|libwww-perl|python|urllib|scrapy|go-http-client|powershell|fetch|axel|aria2) [NC]
+RewriteCond %{REQUEST_URI} !thankyou\.txt$ [NC]
+RewriteRule .* thankyou.txt [L]
+
+# Block direct URL access to styles.css and app.js when opened directly without a same-site referer
+RewriteCond %{REQUEST_URI} \.(css|js)$ [NC]
+RewriteCond %{HTTP_REFERER} ^$
+RewriteRule .* thankyou.txt [L]
+</IfModule>
